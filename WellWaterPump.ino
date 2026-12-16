@@ -21,6 +21,7 @@
 // Include Arduino Libraries (RTTTL is external)
 #include <Wire.h>
 #include <atomic>
+#include <WiFi.h>
 #include <RTTTL.h>             // Get Lib here: https://github.com/2ni/ESP32-RTTTL and then import it.
 #include <VL53L0X.h>           // Install from Arduino IDE, info: https://github.com/pololu/vl53l0x-arduino
 #include <AsyncTCP.h>
