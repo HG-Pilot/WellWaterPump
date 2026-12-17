@@ -1,0 +1,10 @@
+{
+  "additionalFiles": "..\\..\\..\\..,..\\..\\..\\..,..\\..,..\\..,..\\..",
+  "builtInLibrariesFolders": "C:\\Users\\Anton\\AppData\\Local\\Arduino15\\libraries",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:esp32s3:UploadSpeed=115200,USBMode=hwcdc,CDCOnBoot=cdc,MSCOnBoot=default,DFUOnBoot=default,UploadMode=default,CPUFreq=240,FlashMode=qio,FlashSize=16M,PartitionScheme=app3M_fat9M_16MB,DebugLevel=none,PSRAM=opi,LoopCore=1,EventsCore=1,EraseFlash=all,JTAGAdapter=builtin,ZigbeeMode=default",
+  "hardwareFolders": "C:\\Users\\Anton\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0,C:\\Users\\Anton\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\4.0.0",
+  "otherLibrariesFolders": "c:\\Users\\Anton\\Documents\\Arduino\\libraries",
+  "sketchLocation": "C:\\Users\\Anton\\Documents\\Arduino\\SKETCHES\\WellWaterPump"
+}
